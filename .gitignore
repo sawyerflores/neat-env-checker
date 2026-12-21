@@ -1,0 +1,13 @@
+# sawyerflores local ignores (33098c)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+*.log
+.mypy_cache/
+coverage.xml
+.coverage
